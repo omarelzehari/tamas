@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Create or update a Tamas court reservation." />
+    <title>Booking | Tamas</title>
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+  </head>
+  <body class="page--admin" data-page="booking-form">
+    <a class="skip-link" href="#admin-main" data-i18n="skip">Skip to content</a>
+    <div class="admin-layout">
+      <aside class="admin-sidebar" id="admin-sidebar">
+        <a class="brand admin-brand" href="../index.html" aria-label="Tamas home" data-i18n-aria-label="homeLinkLabel" data-logo-root="../assets/images/">
+          <img class="brand-image" alt="Tamas | تماس" hidden />
+          <span class="brand-fallback" aria-hidden="true"><span class="brand-mark"><i></i><i></i><i></i></span><span class="brand-words"><strong>Tamas</strong><b>تماس</b></span></span>
+        </a>
+        <nav class="admin-navigation" aria-label="Admin navigation" data-i18n-aria-label="adminNavigationLabel">
+          <a href="dashboard.html"><span class="admin-nav-icon" aria-hidden="true">01</span><span data-i18n="adminDashboard">Dashboard</span></a>
+          <a class="is-current" href="bookings.html" aria-current="page"><span class="admin-nav-icon" aria-hidden="true">02</span><span data-i18n="adminBookings">Bookings</span></a>
+          <a href="courts.html"><span class="admin-nav-icon" aria-hidden="true">03</span><span data-i18n="adminCourts">Courts</span></a>
+          <a href="settings.html"><span class="admin-nav-icon" aria-hidden="true">04</span><span data-i18n="adminSettings">Settings</span></a>
+        </nav>
+        <div class="admin-sidebar-bottom">
+          <a href="../index.html" data-i18n="adminViewSite">View website</a>
+        </div>
+      </aside>
+      <div class="admin-scrim" data-admin-scrim></div>
+      <div class="admin-main" id="admin-main">
+        <header class="admin-topbar">
+          <button class="admin-menu-toggle" type="button" aria-label="Open admin menu" aria-expanded="false" aria-controls="admin-sidebar"><span></span><span></span></button>
+          <div class="admin-topbar-title"><p class="admin-overline" data-i18n="adminBookings">Bookings</p><h1 data-booking-form-title data-i18n="newBookingTitle">Add a booking</h1></div>
+          <div class="language-switcher admin-language admin-top-language" aria-label="Language" data-i18n-aria-label="languageLabel"><button class="language-button active" type="button" data-language="en" aria-label="English" aria-pressed="true">EN</button><span aria-hidden="true">|</span><button class="language-button" type="button" data-language="ar" aria-label="العربية" aria-pressed="false">ع</button></div>
+          <a class="button button--dark admin-top-action" href="bookings.html" data-i18n="cancelAndReturn">Cancel and return</a>
+        </header>
+        <main class="admin-content">
+          <p class="admin-page-intro" data-i18n="bookingFormIntro">Booking details and totals are calculated for you.</p>
+          <p class="admin-notice" data-admin-notice role="alert" hidden></p>
+          <form class="admin-panel booking-form" data-booking-form>
+            <div class="booking-form-grid">
+              <label class="admin-field"><span data-i18n="customerName">Customer name</span><input name="customerName" type="text" autocomplete="name" maxlength="100" required /></label>
+              <label class="admin-field"><span data-i18n="phoneNumber">Phone number</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" dir="ltr" aria-describedby="phone-hint" required /><small id="phone-hint" data-i18n="phoneHint">Egyptian mobile number, e.g. 01012345678</small></label>
+              <label class="admin-field"><span data-i18n="adminCourts">Court</span><select name="courtId" required data-booking-court><option value="" data-i18n="selectCourt">Select a court</option></select></label>
+              <label class="admin-field"><span data-i18n="operatingDate">Operating date</span><input name="operatingDate" type="date" required /></label>
+              <label class="admin-field"><span data-i18n="dayOfWeek">Day</span><output data-booking-day>—</output></label>
+              <label class="admin-field"><span data-i18n="startTime">Start time</span><input name="startTime" type="time" required /></label>
+              <label class="admin-field"><span data-i18n="duration">Duration (hours)</span><input name="duration" type="number" min="0.5" max="12" step="0.5" value="1" required /></label>
+              <label class="admin-field"><span data-i18n="endTime">End time</span><output data-booking-end>—</output></label>
+              <label class="admin-field"><span data-i18n="hourlyPrice">Hourly price</span><output data-booking-rate>—</output></label>
+              <label class="admin-field"><span data-i18n="totalPrice">Total price</span><output data-booking-total>—</output></label>
+              <label class="admin-field"><span data-i18n="paymentStatus">Payment status</span><select name="paymentStatus"><option value="pending" data-i18n="pending">Pending</option><option value="paid" data-i18n="paid">Paid</option></select></label>
+              <label class="admin-field"><span data-i18n="bookingStatus">Booking status</span><select name="status"><option value="confirmed" data-i18n="confirmed">Confirmed</option><option value="cancelled" data-i18n="cancelled">Cancelled</option></select></label>
+              <label class="admin-field admin-field--wide"><span data-i18n="notes">Notes (optional)</span><textarea name="notes" rows="3" maxlength="500"></textarea></label>
+              <p class="booking-availability admin-field--wide" data-booking-validation role="status" aria-live="polite"></p>
+            </div>
+            <div class="booking-form-actions"><a class="text-link text-link--dark" href="bookings.html" data-i18n="cancelAndReturn">Cancel and return</a><button class="button button--lime" type="submit" data-i18n="saveBooking">Save booking</button></div>
+          </form>
+        </main>
+      </div>
+    </div>
+    <script src="../assets/js/app.js"></script>
+    <script src="../assets/js/admin.js"></script>
+  </body>
+</html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Sign in to the Tamas football-court operations demo." />
+    <title>Admin Login | Tamas</title>
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+  </head>
+  <body class="page--login">
+    <a class="skip-link" href="#main-content" data-i18n="skip">Skip to content</a>
+
+    <main class="login-shell" id="main-content">
+      <aside class="login-aside">
+        <a class="brand login-brand" href="../index.html" aria-label="Tamas home" data-i18n-aria-label="homeLinkLabel" data-logo-root="../assets/images/">
+          <img class="brand-image" alt="Tamas | تماس" hidden />
+          <span class="brand-fallback" aria-hidden="true"><span class="brand-mark"><i></i><i></i><i></i></span><span class="brand-words"><strong>Tamas</strong><b>تماس</b></span></span>
+        </a>
+
+        <div class="login-aside-content">
+          <p class="login-eyebrow" data-i18n="loginAsideEyebrow">TAMAS / CONTROL ROOM</p>
+          <h1 data-i18n="loginAsideTitle">Every court,<br /><em>under control.</em></h1>
+          <p class="login-aside-description" data-i18n="loginAsideDescription">A focused space to keep bookings, courts, and payments moving.</p>
+        </div>
+
+        <div class="login-aside-footer">
+          <span class="login-status-dot" aria-hidden="true"></span>
+          <span data-i18n="loginAsideNote">For Tamas administrators</span>
+        </div>
+        <div class="login-pitch" aria-hidden="true"><span></span></div>
+      </aside>
+
+      <section class="login-main" aria-labelledby="login-title">
+        <div class="login-toolbar">
+          <div class="language-switcher" aria-label="Language" data-i18n-aria-label="languageLabel">
+            <button class="language-button active" type="button" data-language="en" aria-label="English" aria-pressed="true">EN</button>
+            <span aria-hidden="true">|</span>
+            <button class="language-button" type="button" data-language="ar" aria-label="العربية" aria-pressed="false">ع</button>
+          </div>
+        </div>
+
+        <div class="login-card">
+          <p class="login-card-eyebrow" data-i18n="loginCardEyebrow">ADMIN ACCESS</p>
+          <h2 id="login-title" data-i18n="loginTitle">Sign in to Tamas</h2>
+          <p class="login-intro" data-i18n="loginDescription">Use your admin details to continue to the operations dashboard.</p>
+
+          <form id="demo-login-form" class="login-form" method="post">
+            <div class="login-field">
+              <label for="login-email" data-i18n="loginEmailLabel">Email address</label>
+              <input id="login-email" name="email" type="email" autocomplete="username" dir="ltr" required />
+            </div>
+            <div class="login-field">
+              <label for="login-password" data-i18n="loginPasswordLabel">Password</label>
+              <input id="login-password" name="password" type="password" autocomplete="current-password" required />
+            </div>
+            <p class="login-demo-note" data-i18n="loginDemoNote">Demo access only. Enter any valid email and a password to continue; no credentials are checked.</p>
+            <button class="button button--lime login-submit" type="submit" data-i18n="loginSubmit">Continue to dashboard</button>
+          </form>
+
+          <a class="login-home-link" href="../index.html" data-i18n="loginBackHome">Back to Tamas home</a>
+        </div>
+      </section>
+    </main>
+
+    <script src="../assets/js/app.js"></script>
+  </body>
+</html>

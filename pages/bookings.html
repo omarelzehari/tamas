@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Search and manage Tamas court reservations." />
+    <title>Bookings | Tamas</title>
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+  </head>
+  <body class="page--admin" data-page="bookings">
+    <a class="skip-link" href="#admin-main" data-i18n="skip">Skip to content</a>
+    <div class="admin-layout">
+      <aside class="admin-sidebar" id="admin-sidebar">
+        <a class="brand admin-brand" href="../index.html" aria-label="Tamas home" data-i18n-aria-label="homeLinkLabel" data-logo-root="../assets/images/">
+          <img class="brand-image" alt="Tamas | تماس" hidden />
+          <span class="brand-fallback" aria-hidden="true"><span class="brand-mark"><i></i><i></i><i></i></span><span class="brand-words"><strong>Tamas</strong><b>تماس</b></span></span>
+        </a>
+        <nav class="admin-navigation" aria-label="Admin navigation" data-i18n-aria-label="adminNavigationLabel">
+          <a href="dashboard.html"><span class="admin-nav-icon" aria-hidden="true">01</span><span data-i18n="adminDashboard">Dashboard</span></a>
+          <a class="is-current" href="bookings.html" aria-current="page"><span class="admin-nav-icon" aria-hidden="true">02</span><span data-i18n="adminBookings">Bookings</span></a>
+          <a href="courts.html"><span class="admin-nav-icon" aria-hidden="true">03</span><span data-i18n="adminCourts">Courts</span></a>
+          <a href="settings.html"><span class="admin-nav-icon" aria-hidden="true">04</span><span data-i18n="adminSettings">Settings</span></a>
+        </nav>
+        <div class="admin-sidebar-bottom">
+          <a href="../index.html" data-i18n="adminViewSite">View website</a>
+        </div>
+      </aside>
+      <div class="admin-scrim" data-admin-scrim></div>
+      <div class="admin-main" id="admin-main">
+        <header class="admin-topbar">
+          <button class="admin-menu-toggle" type="button" aria-label="Open admin menu" aria-expanded="false" aria-controls="admin-sidebar"><span></span><span></span></button>
+          <div class="admin-topbar-title"><p class="admin-overline" data-i18n="adminProfile">Administrator</p><h1 data-i18n="bookingsTitle">Reservations</h1></div>
+          <div class="language-switcher admin-language admin-top-language" aria-label="Language" data-i18n-aria-label="languageLabel"><button class="language-button active" type="button" data-language="en" aria-label="English" aria-pressed="true">EN</button><span aria-hidden="true">|</span><button class="language-button" type="button" data-language="ar" aria-label="العربية" aria-pressed="false">ع</button></div>
+          <a class="button button--lime admin-top-action" href="booking-form.html" data-i18n="addBooking">Add booking</a>
+        </header>
+        <main class="admin-content">
+          <p class="admin-page-intro" data-i18n="bookingsIntro">Find and manage every reservation.</p>
+          <p class="admin-notice" data-admin-notice role="status" hidden></p>
+          <section class="admin-panel booking-filters" aria-label="Booking search and filters" data-i18n-aria-label="bookingFiltersLabel">
+            <label class="filter-search"><span data-i18n="searchBookings">Search name, phone, booking ID, or court</span><input type="search" data-booking-search /></label>
+            <label><span data-i18n="filterDate">Operating date</span><input type="date" data-filter-date /></label>
+            <label><span data-i18n="filterCourt">Court</span><select data-filter-court><option value="" data-i18n="allCourts">All courts</option></select></label>
+            <label><span data-i18n="filterPayment">Payment</span><select data-filter-payment><option value="" data-i18n="allPayments">All payment statuses</option><option value="paid" data-i18n="paid">Paid</option><option value="pending" data-i18n="pending">Pending</option></select></label>
+            <label><span data-i18n="filterBooking">Booking status</span><select data-filter-status><option value="" data-i18n="allBookingStatuses">All booking statuses</option><option value="confirmed" data-i18n="confirmed">Confirmed</option><option value="cancelled" data-i18n="cancelled">Cancelled</option></select></label>
+          </section>
+          <section class="booking-results-section">
+            <div class="admin-panel-heading"><h2 data-i18n="bookingResults">Bookings</h2><span class="result-count" data-booking-count>0</span></div>
+            <div class="booking-list" data-booking-list></div>
+          </section>
+        </main>
+      </div>
+    </div>
+    <script src="../assets/js/app.js"></script>
+    <script src="../assets/js/admin.js"></script>
+  </body>
+</html>

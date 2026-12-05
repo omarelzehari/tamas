@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Tamas is a bilingual admin system for football-court operations." />
+    <title>Tamas | Football Court Management</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content" data-i18n="skip">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Tamas home" data-i18n-aria-label="homeLinkLabel" data-logo-root="assets/images/">
+          <img class="brand-image" alt="Tamas | تماس" hidden />
+          <span class="brand-fallback" aria-hidden="true"><span class="brand-mark"><i></i><i></i><i></i></span><span class="brand-words"><strong>Tamas</strong><b>تماس</b></span></span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-navigation">
+          <span></span><span></span>
+        </button>
+
+        <nav class="site-navigation" id="site-navigation" aria-label="Primary navigation" data-i18n-aria-label="primaryNavigationLabel">
+          <a href="#features" data-i18n="navFeatures">Features</a>
+          <a href="#how-it-works" data-i18n="navHow">How it works</a>
+          <a href="pages/about.html" data-i18n="navAbout">About</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="language-switcher" aria-label="Language" data-i18n-aria-label="languageLabel">
+            <button class="language-button active" type="button" data-language="en" aria-pressed="true">EN</button>
+            <span aria-hidden="true">|</span>
+            <button class="language-button" type="button" data-language="ar" aria-pressed="false">ع</button>
+          </div>
+          <a class="button button--dark button--small" href="pages/login.html" data-i18n="adminLogin">Admin login</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero section">
+        <div class="hero-pitch" aria-hidden="true"></div>
+        <div class="container hero-layout">
+          <div class="hero-copy">
+            <h1 data-i18n="heroTitle">Manage every court<br /><em>from one screen.</em></h1>
+            <p data-i18n="heroDescription">Create reservations, check court availability, and follow payments in one admin workspace.</p>
+            <div class="hero-actions">
+              <a class="button button--lime" href="pages/login.html" data-i18n="goToAdmin">Open admin area</a>
+              <a class="text-link" href="#dashboard-preview" data-i18n="viewPreview">View the dashboard</a>
+            </div>
+            <dl class="hero-facts">
+              <div><dt>10</dt><dd data-i18n="courtsLabel">Courts</dd></div>
+              <div><dt>12</dt><dd data-i18n="hoursLabel">Operating hours</dd></div>
+              <div><dt>3–3</dt><dd data-i18n="timeLabel">PM to AM</dd></div>
+            </dl>
+          </div>
+
+          <div class="dashboard-preview" aria-label="Tamas dashboard preview">
+            <div class="preview-topbar">
+              <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span data-i18n="dashboardLabel">Today’s control room</span>
+              <span class="preview-sample-label" data-i18n="previewSampleLabel">Illustrative sample</span>
+              <span class="preview-avatar">TA</span>
+            </div>
+            <div class="preview-content">
+              <div class="preview-heading">
+                <div><p data-i18n="previewGreeting">Today at a glance</p><h2 data-i18n="previewHeading">Match day overview</h2></div>
+                <time data-i18n="previewToday">TODAY</time>
+              </div>
+              <div class="preview-metrics">
+                <article><span data-i18n="metricBookings">Today’s bookings</span><strong>18</strong><small>4 <span data-i18n="sinceYesterday">more than yesterday</span></small></article>
+                <article><span data-i18n="metricRevenue">Collected</span><strong>8,400 <small>EGP</small></strong><small data-i18n="paidBookings">12 paid bookings</small></article>
+              </div>
+              <section class="schedule-panel" aria-label="Upcoming bookings">
+                <div class="panel-heading"><span data-i18n="nextBookings">Next bookings</span><a href="#features" data-i18n="viewAll">View all</a></div>
+                <div class="booking-row"><time>6:00 <small>PM</small></time><i class="court-dot" aria-hidden="true"></i><span><b data-i18n="court01">Court 01 · El Kaptain</b><small data-i18n="previewBookingOne">Booking #018</small></span><span class="status status--confirmed" data-i18n="confirmed">Confirmed</span></div>
+                <div class="booking-row"><time>7:30 <small>PM</small></time><i class="court-dot court-dot--muted" aria-hidden="true"></i><span><b data-i18n="court04">Court 04 · Pyramids</b><small data-i18n="previewBookingTwo">Booking #019</small></span><span class="status status--pending" data-i18n="pending">Pending</span></div>
+              </section>
+              <section class="availability-preview" aria-label="Court availability">
+                <span data-i18n="availabilityLabel">Court availability</span>
+                <div aria-hidden="true"><i></i><i></i><i class="is-busy"></i><i></i><i class="is-busy"></i><i></i><i></i><i class="is-busy"></i><i></i><i></i></div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="facts-section" aria-label="Tamas at a glance">
+        <div class="container facts-grid">
+          <article><strong>10</strong><span data-i18n="factCourts">Courts under control</span></article>
+          <article><strong>12</strong><span data-i18n="factHours">Hours, 3 PM until 3 AM</span></article>
+          <article><strong>01</strong><span data-i18n="factCenter">Control center for it all</span></article>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="container">
+          <div class="section-heading section-heading--split">
+            <h2 data-i18n="featuresTitle">The work behind each<br /><em>match, in order.</em></h2>
+            <p data-i18n="featuresDescription">The admin gets the information needed to make bookings, track payments, and keep every court ready.</p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card"><h3 data-i18n="featureBookingTitle">Bookings in one place</h3><p data-i18n="featureBookingText">Create, update, find, cancel, or delete a reservation.</p></article>
+            <article class="feature-card"><h3 data-i18n="featureConflictTitle">Conflict checks before saving</h3><p data-i18n="featureConflictText">The schedule rejects overlapping confirmed bookings on the same court.</p></article>
+            <article class="feature-card"><h3 data-i18n="featurePaymentsTitle">Payment records</h3><p data-i18n="featurePaymentsText">See collected revenue, expected revenue, and pending payments separately.</p></article>
+            <article class="feature-card"><h3 data-i18n="featureInsightsTitle">Daily operations</h3><p data-i18n="featureInsightsText">Review upcoming bookings and the availability of all ten courts.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section workflow" id="how-it-works">
+        <div class="container workflow-layout">
+          <div class="workflow-copy">
+            <h2 data-i18n="howTitle">A practical flow for<br /><em>every match day.</em></h2>
+            <p data-i18n="howDescription">Each action follows the same order as a normal day at the courts.</p>
+            <a class="text-link text-link--dark" href="pages/login.html" data-i18n="tryAdmin">Open admin area</a>
+          </div>
+          <ol class="workflow-steps">
+            <li><span>01</span><div><h3 data-i18n="stepOneTitle">Set up your courts</h3><p data-i18n="stepOneText">Set the hourly price and availability status for each court.</p></div></li>
+            <li><span>02</span><div><h3 data-i18n="stepTwoTitle">Create a booking</h3><p data-i18n="stepTwoText">Add the reservation and check the schedule before saving.</p></div></li>
+            <li><span>03</span><div><h3 data-i18n="stepThreeTitle">Run the day</h3><p data-i18n="stepThreeText">Follow payments, bookings, and availability in one view.</p></div></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section dashboard-showcase" id="dashboard-preview">
+        <div class="container showcase-layout">
+          <div class="showcase-copy">
+            <h2 data-i18n="showcaseTitle">Know what needs<br /><em>attention today.</em></h2>
+            <p data-i18n="showcaseDescription">The dashboard groups bookings, availability, and payment totals in a single operational view.</p>
+            <a class="button button--lime" href="pages/login.html" data-i18n="accessAdmin">Access admin area</a>
+          </div>
+          <div class="showcase-board" aria-hidden="true">
+            <div class="board-nav"><span>T.</span><i></i><i></i><i></i></div>
+            <div class="board-main"><div class="board-head"><b></b><i></i></div><div class="board-charts"><span></span><span></span><span></span></div><div class="board-list"><i></i><i></i><i></i><i></i></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section final-cta">
+        <div class="container">
+          <h2 data-i18n="ctaTitle">Take control of<br /><em>every match day.</em></h2>
+          <a class="button button--dark" href="pages/login.html" data-i18n="adminLogin">Admin login</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="brand" href="index.html" aria-label="Tamas home" data-i18n-aria-label="homeLinkLabel" data-logo-root="assets/images/">
+          <img class="brand-image" alt="Tamas | تماس" hidden />
+          <span class="brand-fallback" aria-hidden="true"><span class="brand-mark"><i></i><i></i><i></i></span><span class="brand-words"><strong>Tamas</strong><b>تماس</b></span></span>
+        </a>
+        <p data-i18n="footerNote">Made for football-court operations.</p>
+        <div class="footer-right">
+          <div class="language-switcher language-switcher--footer" aria-label="Language" data-i18n-aria-label="languageLabel"><button class="language-button active" type="button" data-language="en" aria-pressed="true">EN</button><span aria-hidden="true">|</span><button class="language-button" type="button" data-language="ar" aria-pressed="false">ع</button></div>
+          <small>© <span id="current-year"></span> Tamas</small>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
